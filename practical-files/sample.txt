@@ -1,0 +1,5 @@
+My Practical Work
+
+This is my third file for the Computing Essentials lab.
+I am learning how to create folders and manage files
+using GitHub.
